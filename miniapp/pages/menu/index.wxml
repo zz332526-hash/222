@@ -1,0 +1,12 @@
+<view>
+  <block wx:for="{{categories}}" wx:key="id">
+    <view><text>{{item.name}}</text></view>
+    <block wx:for="{{item.products}}" wx:key="id">
+      <view style="display:flex;justify-content:space-between;padding:8px 0;">
+        <text>{{item.name}} ¥{{item.price}}</text>
+        <button size="mini" data-product="{{item}}" bindtap="addToCart">加入</button>
+      </view>
+    </block>
+  </block>
+  <button bindtap="goCheckout">去结算({{cartCount}})</button>
+</view>
