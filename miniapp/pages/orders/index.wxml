@@ -1,0 +1,15 @@
+<view class="page">
+  <view class="tabs">
+    <view wx:for="{{tabs}}" wx:key="value" class="tab {{activeStatus===item.value?'active':''}}" data-value="{{item.value}}" bindtap="switchTab">{{item.label}}</view>
+  </view>
+
+  <block wx:if="{{list.length}}">
+    <view wx:for="{{list}}" wx:key="id" class="card" data-id="{{item.id}}" bindtap="openDetail">
+      <view>订单号：{{item.orderNo}}</view>
+      <view>金额：¥{{item.payAmount}}</view>
+      <view>状态：{{item.status}}</view>
+      <button wx:if="{{item.status===0}}" size="mini" data-id="{{item.id}}" catchtap="cancelOrder">取消</button>
+    </view>
+  </block>
+  <view wx:else class="empty">暂无订单</view>
+</view>

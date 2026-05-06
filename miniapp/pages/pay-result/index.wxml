@@ -1,0 +1,5 @@
+<view class="page">
+  <view class="title">{{paid?'支付成功':'支付未完成'}}</view>
+  <view>订单ID：{{orderId}}</view>
+  <button bindtap="goOrders">查看订单</button>
+</view>

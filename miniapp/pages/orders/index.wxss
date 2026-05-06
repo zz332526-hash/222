@@ -1,0 +1,6 @@
+.page{padding:12px;}
+.tabs{display:flex;gap:8px;overflow:auto;margin-bottom:12px;}
+.tab{padding:6px 10px;background:#f2f2f2;border-radius:12px;white-space:nowrap}
+.active{background:#07c160;color:#fff;}
+.card{padding:10px;border:1px solid #eee;border-radius:8px;margin-bottom:10px;}
+.empty{color:#999;text-align:center;margin-top:40px;}

@@ -1,0 +1,6 @@
+<view>
+  <view wx:for="{{cart}}" wx:key="productId">{{item.name}} x {{item.quantity}} = ¥{{item.price * item.quantity}}</view>
+  <view>桌号：<input value="{{tableNo}}" bindinput="onTableNoInput"/></view>
+  <view>合计：¥{{total}}</view>
+  <button bindtap="submitOrder">提交并支付</button>
+</view>
